@@ -95,3 +95,39 @@
         padding-bottom: 70px;
     }
 }
+
+
+/* v4.6 Terms navigation compatibility */
+.site-header nav {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+footer > div:last-child {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 760px) {
+    .site-header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        width: 100%;
+    }
+
+    .site-header nav a {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 420px) {
+    .site-header nav {
+        gap: 6px 10px;
+    }
+
+    .site-header nav a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
